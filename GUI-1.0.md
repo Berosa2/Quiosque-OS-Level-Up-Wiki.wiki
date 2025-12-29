@@ -18,3 +18,6 @@ For an good object arrange we  think the best sollution is.
 
 > ## Middle area
 >> Putting the most important information or content like "Content Editor" or "bio" or even "Login".
+
+> # Botton area
+>> Putting the styles buttons like "font scale", "color" for text edit
