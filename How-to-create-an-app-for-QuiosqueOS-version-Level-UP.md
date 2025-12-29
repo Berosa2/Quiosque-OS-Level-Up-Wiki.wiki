@@ -23,6 +23,8 @@ after the GUI done, you gonna create one more thing in the gui list, its called 
 3. the y position
 4. the Height
 5. the width
+6. the oppacity of the block
+7. the layer
 # Scripts
 the scripts are not so simple, first you need to create an list on the content list and called it "scripts" with an json on it "{}" and on the scripts json you gonna white the name of the code on the gui you gonna use and create an json on it. On the json you created before you gonna write **"Start":[]** to when the gui load the code will automatic start.
 Now in the arraw, _every line gona be an line of code and the code will execute in step by step, 1 to 2 to 3 and belong_ .
