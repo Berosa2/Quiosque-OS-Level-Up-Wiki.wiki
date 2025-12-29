@@ -10,11 +10,11 @@ The colors today are more black and white than red and blue, but in QuisqueOS: L
 In the gui you can put on the 6 space of the arraw the opacity level, whe recommend letting the opacity in 200 or 255 for an translucid effect.
 # Objects Arange
 For an good object arrange we  think the best sollution is.
-> Up area
+> ## Up area
 >> Putting the most important stuf there like "Save" and "Load".
 
-> Left area
+> ## Left area
 >> Putting the other buttons that are not soo inportant, like the "Edit content" or "Credits".
 
-> Middle area
+> ## Middle area
 >> Putting the most important information or content like "Content Editor" or "bio" or even "Login".
